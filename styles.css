@@ -1,0 +1,99 @@
+/* PALETA ROMANA */
+:root {
+  --marble: #f3efe4;
+  --roman-red: #274a58;
+  --roman-gold: #c59b4a;
+  --text-dark: #3a2b1a;
+  --text-muted: #5c4a35;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--marble);
+  font-family: "Georgia", "Times New Roman", serif;
+  color: var(--text-dark);
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* CABEÇALHO */
+header {
+  text-align: center;
+  padding: 20px;
+  border-bottom: 3px solid var(--roman-gold);
+}
+
+header h1 {
+  color: var(--roman-red);
+  font-size: 2.2rem;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+/* CARD / CAIXA PRINCIPAL */
+.card {
+  background: rgba(255, 255, 255, 0.7);
+  border: 2px solid var(--roman-gold);
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+.card h2 {
+  color: var(--roman-red);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* CADA CURIOSIDADE */
+.curiosity {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.curiosity img {
+  width: 150px;
+  height: 110px;
+  object-fit: cover;
+  border: 2px solid var(--roman-gold);
+  border-radius: 8px;
+}
+
+.curiosity p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.curiosity strong {
+  color: var(--roman-red);
+}
+
+.rodape {
+  text-align: center;
+  margin-top: 40px;
+  padding: 15px 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  border-top: 2px solid var(--roman-gold);
+}
+
+.curiosidades li{
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--roman-gold);
+
+}
